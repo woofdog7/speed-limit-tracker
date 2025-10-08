@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="#111"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- SPEED LIMIT SIGN -->
+    <FrameLayout
+        android:id="@+id/signContainer"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/speed_sign_background">
+
+        <TextView
+            android:id="@+id/tvLimit"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="--"
+            android:textSize="72sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- ROAD INFO -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waiting for location…"
+        android:textSize="16sp"
+        android:textColor="#EEEEEE"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:padding="8dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginTop="32dp"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Start"
+            android:backgroundTint="#4CAF50"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Stop"
+            android:backgroundTint="#F44336"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+</LinearLayout>
