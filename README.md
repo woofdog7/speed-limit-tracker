@@ -35,6 +35,10 @@ Note: Don't use this. The app's very early stage, and hasn't been tested outside
 - Data filtering: runs on-device to avoid false matches  
 - UI: minimal, just a digital speed limit sign and status text  
 
+### Code Documentation
+
+For a comprehensive line-by-line explanation of the MainActivity.kt code, see [MAINACTIVITY_EXPLANATION.md](MAINACTIVITY_EXPLANATION.md).
+
 ---
 
 ## Setup
